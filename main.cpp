@@ -20,7 +20,7 @@ int main()
     
     else if (age >= 36 && age <= 50)
     cout<<" ticket : 4"<<endl;
-    else if (age >= 51 && age <= 60)
+    else if (age >= 51 && age > 60)
     cout<<" older";
     return 0;
 }
